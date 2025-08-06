@@ -1,0 +1,13 @@
+.venv
+.vscode
+.gradio
+.github
+__pycache__
+
+*_local.cmd
+references.txt
+
+.env
+
+# Ignore Python cache files
+*.pyc

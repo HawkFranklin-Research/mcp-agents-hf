@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Netflix Subscription",
+    "description": "Monthly Netflix payment",
+    "amount": 15.99,
+    "period": "monthly",
+    "created_at": "2025-06-01T00:00:00Z",
+    "updated_at": "2025-06-01T00:00:00Z"
+  },
+  {
+    "name": "Gym Membership",
+    "description": "Monthly gym fee",
+    "amount": 30.0,
+    "period": "monthly",
+    "created_at": "2025-06-01T00:00:00Z",
+    "updated_at": "2025-06-01T00:00:00Z"
+  },
+  {
+    "name": "Spotify Premium",
+    "description": "Monthly Spotify subscription",
+    "amount": 9.99,
+    "period": "monthly",
+    "created_at": "2025-06-01T00:00:00Z",
+    "updated_at": "2025-06-01T00:00:00Z"
+  },
+  {
+    "name": "Amazon Prime",
+    "description": "Annual Amazon Prime membership",
+    "amount": 119.0,
+    "period": "yearly",
+    "created_at": "2025-06-01T00:00:00Z",
+    "updated_at": "2025-06-01T00:00:00Z"
+  },
+  {
+    "name": "Adobe Creative Cloud",
+    "description": "Monthly Adobe subscription for design tools",
+    "amount": 52.99,
+    "period": "monthly",
+    "created_at": "2025-06-01T00:00:00Z",
+    "updated_at": "2025-06-01T00:00:00Z"
+  },
+  {
+    "name": "Telephone Bill",
+    "description": "Monthly telephone bill",
+    "amount": 45.0,
+    "period": "monthly",
+    "created_at": "2025-06-01T00:00:00Z",
+    "updated_at": "2025-06-01T00:00:00Z"
+  },
+  {
+    "name": "Gym Membership",
+    "description": "Monthly gym membership fee",
+    "amount": 30.0,
+    "period": "monthly",
+    "created_at": "2025-06-01T00:00:00Z",
+    "updated_at": "2025-06-01T00:00:00Z"
+  }
+]

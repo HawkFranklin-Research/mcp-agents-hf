@@ -1,0 +1,227 @@
+[
+  {
+    "name": "Birthday Party",
+    "description": "John's 30th birthday celebration",
+    "tags": ["party", "birthday"],
+    "date": "2025-07-15T18:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-06-09T00:00:00Z",
+    "updated_at": "2025-06-09T00:00:00Z"
+  },
+  {
+    "name": "Weekly Team Meeting",
+    "description": "Recurring team sync-up",
+    "tags": ["meeting", "work"],
+    "date": "2025-06-10T10:00:00Z",
+    "period": "recurring",
+    "created_at": "2025-06-09T00:00:00Z",
+    "updated_at": "2025-06-09T00:00:00Z"
+  },
+  {
+    "name": "Friends Meetup",
+    "description": "Dinner at Exclusive Restaurant with friends.",
+    "tags": ["dinner", "friends", "get-together"],
+    "date": "2025-04-26T19:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-26T18:00:00Z",
+    "updated_at": "2025-04-26T18:00:00Z"
+  },
+  {
+    "name": "Car Service & Repair",
+    "description": "Car went for service and repair, including taxi travel.",
+    "tags": ["car", "service", "repair", "travel"],
+    "date": "2025-04-02T09:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-02T08:00:00Z",
+    "updated_at": "2025-04-02T08:00:00Z"
+  },
+  {
+    "name": "Family Dinner",
+    "description": "Dinner with family at a restaurant.",
+    "tags": ["family", "dinner", "restaurant"],
+    "date": "2025-04-14T19:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-14T18:00:00Z",
+    "updated_at": "2025-04-14T18:00:00Z"
+  },
+  {
+    "name": "Business Lunch Meeting",
+    "description": "Lunch meeting with client at a restaurant.",
+    "tags": ["business", "lunch", "client", "restaurant"],
+    "date": "2025-04-20T13:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-20T12:00:00Z",
+    "updated_at": "2025-04-20T12:00:00Z"
+  },
+  {
+    "name": "Team Outing",
+    "description": "Team dinner at a fine dining restaurant.",
+    "tags": ["team", "outing", "dinner", "restaurant"],
+    "date": "2025-04-22T19:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-22T18:00:00Z",
+    "updated_at": "2025-04-22T18:00:00Z"
+  },
+  {
+    "name": "Gala Night",
+    "description": "Gala dinner event at a luxury venue.",
+    "tags": ["gala", "dinner", "event", "luxury"],
+    "date": "2025-04-30T20:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-30T19:00:00Z",
+    "updated_at": "2025-04-30T19:00:00Z"
+  },
+  {
+    "name": "Investment Planning Session",
+    "description": "Session to discuss and plan investments after transfer to investment account.",
+    "tags": ["investment", "planning", "finance"],
+    "date": "2025-04-16T17:30:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-16T17:00:00Z",
+    "updated_at": "2025-04-16T17:00:00Z"
+  },
+  {
+    "name": "Office Supplies Purchase",
+    "description": "Bought office supplies for work.",
+    "tags": ["office", "supplies", "purchase"],
+    "date": "2025-04-11T14:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-11T13:00:00Z",
+    "updated_at": "2025-04-11T13:00:00Z"
+  },
+  {
+    "name": "Vegetable Shopping",
+    "description": "Bought vegetables for home use.",
+    "tags": ["shopping", "grocery", "home"],
+    "date": "2025-04-01T19:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-01T19:00:00Z",
+    "updated_at": "2025-04-01T19:00:00Z"
+  },
+  {
+    "name": "Stock Sale Day",
+    "description": "Sold stocks for profit.",
+    "tags": ["stock", "sale", "investment"],
+    "date": "2025-04-02T10:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-02T10:00:00Z",
+    "updated_at": "2025-04-02T10:00:00Z"
+  },
+  {
+    "name": "Gift Received",
+    "description": "Received a gift from a friend.",
+    "tags": ["gift", "income", "friend"],
+    "date": "2025-04-03T09:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-03T09:00:00Z",
+    "updated_at": "2025-04-03T09:00:00Z"
+  },
+  {
+    "name": "Freelance Work Payment",
+    "description": "Received payment for freelance work.",
+    "tags": ["freelance", "income", "work"],
+    "date": "2025-04-04T09:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-04T09:00:00Z",
+    "updated_at": "2025-04-04T09:00:00Z"
+  },
+  {
+    "name": "Lunch at Cafe",
+    "description": "Lunch with friends at a cafe.",
+    "tags": ["lunch", "cafe", "friends"],
+    "date": "2025-04-05T13:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-05T13:00:00Z",
+    "updated_at": "2025-04-05T13:00:00Z"
+  },
+  {
+    "name": "Electronics Purchase",
+    "description": "Bought new electronics for home.",
+    "tags": ["electronics", "purchase", "home"],
+    "date": "2025-04-06T12:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-06T12:00:00Z",
+    "updated_at": "2025-04-06T12:00:00Z"
+  },
+  {
+    "name": "Business Income Day",
+    "description": "Received business income.",
+    "tags": ["business", "income"],
+    "date": "2025-04-07T10:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-07T10:00:00Z",
+    "updated_at": "2025-04-07T10:00:00Z"
+  },
+  {
+    "name": "Bonus Received",
+    "description": "Received a bonus at work.",
+    "tags": ["bonus", "income", "work"],
+    "date": "2025-04-08T10:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-08T10:00:00Z",
+    "updated_at": "2025-04-08T10:00:00Z"
+  },
+  {
+    "name": "Clothing Shopping",
+    "description": "Bought new clothes.",
+    "tags": ["shopping", "clothing"],
+    "date": "2025-04-08T12:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-08T12:00:00Z",
+    "updated_at": "2025-04-08T12:00:00Z"
+  },
+  {
+    "name": "Dividend Income Day",
+    "description": "Received dividend from investments.",
+    "tags": ["dividend", "income", "investment"],
+    "date": "2025-04-09T10:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-09T10:00:00Z",
+    "updated_at": "2025-04-09T10:00:00Z"
+  },
+  {
+    "name": "Doctor Visit",
+    "description": "Consultation with doctor for health checkup.",
+    "tags": ["medical", "doctor", "health"],
+    "date": "2025-04-15T11:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-15T11:00:00Z",
+    "updated_at": "2025-04-15T11:00:00Z"
+  },
+  {
+    "name": "Hospitalization",
+    "description": "Hospital charges for treatment and stay.",
+    "tags": ["hospital", "treatment", "medical"],
+    "date": "2025-04-16T15:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-16T15:00:00Z",
+    "updated_at": "2025-04-16T15:00:00Z"
+  },
+  {
+    "name": "Pharmacy Shopping",
+    "description": "Purchased medicines from pharmacy.",
+    "tags": ["pharmacy", "medical", "shopping"],
+    "date": "2025-04-17T17:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-17T17:00:00Z",
+    "updated_at": "2025-04-17T17:00:00Z"
+  },
+  {
+    "name": "Household Items Purchase",
+    "description": "Bought household items for daily use.",
+    "tags": ["household", "shopping", "home"],
+    "date": "2025-04-18T14:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-18T14:00:00Z",
+    "updated_at": "2025-04-18T14:00:00Z"
+  },
+  {
+    "name": "Home Cleaning Service",
+    "description": "Professional cleaning service for home.",
+    "tags": ["household", "cleaning", "service"],
+    "date": "2025-04-19T16:00:00Z",
+    "period": "one-time",
+    "created_at": "2025-04-19T16:00:00Z",
+    "updated_at": "2025-04-19T16:00:00Z"
+  }
+]

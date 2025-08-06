@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Citigroup Account",
+    "description": "Main personal account for daily transactions",
+    "balance": 1500.0,
+    "currency_code": "USD",
+    "created_at": "2025-06-09T00:00:00Z",
+    "updated_at": "2025-06-09T00:00:00Z"
+  },
+  {
+    "name": "Savings Account",
+    "description": "Savings for future goals",
+    "balance": 5000.0,
+    "currency_code": "USD",
+    "created_at": "2025-06-09T00:00:00Z",
+    "updated_at": "2025-06-09T00:00:00Z"
+  },
+  {
+    "name": "Investment Account",
+    "description": "Long-term investment account",
+    "balance": 10000.0,
+    "currency_code": "USD",
+    "created_at": "2025-06-09T00:00:00Z",
+    "updated_at": "2025-06-09T00:00:00Z"
+  },
+  {
+    "name": "HDFC Bank",
+    "description": "Account for business transactions",
+    "balance": 7500.0,
+    "currency_code": "USD",
+    "created_at": "2025-06-09T00:00:00Z",
+    "updated_at": "2025-06-09T00:00:00Z"
+  },
+  {
+    "name": "PayPal Account",
+    "description": "Online payment account",
+    "balance": 2000.0,
+    "currency_code": "USD",
+    "created_at": "2025-06-09T00:00:00Z",
+    "updated_at": "2025-06-09T00:00:00Z"
+  }
+]

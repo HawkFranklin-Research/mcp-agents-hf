@@ -1,0 +1,6 @@
+tinyagent-py[all]==0.0.8
+cloudpickle
+modal
+jinja2
+pyyaml
+gradio[mcp]

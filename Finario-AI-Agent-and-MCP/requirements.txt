@@ -1,0 +1,12 @@
+# Core dependencies for Spend Analyzer MCP
+gradio[mcp]
+black
+sqlalchemy
+psycopg2-binary
+smolagents[toolkit,mcp,openai,vision,telemetry,gradio,transformers,litellm]==1.18.0
+hf_xet
+openai 
+modal
+nebius
+langchain-sambanova
+dateparser
